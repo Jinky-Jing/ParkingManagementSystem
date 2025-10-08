@@ -1,0 +1,42 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.Master.cs" Inherits="ParkingManagementSystem.Admin.AdminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>后台管理 - 停车场系统</title>
+    <link href="~/Styles/Main.css?v=1.1" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <%-- 管理员专用的页头 --%>
+        <header class="admin-header">
+            <h1>停车场后台管理</h1>
+            <nav>
+                <ul>
+                    <li><a href="AdminDashboard.aspx">管理首页</a></li>
+                    <li><a href="UserManagement.aspx">用户管理</a></li>
+                    <li><a href="SpaceManagement.aspx">车位管理</a></li>
+                    <li><a href="RecordManagement.aspx">记录查询</a></li>
+                    <li><a href="ManualParking.aspx">停车管理</a></li>
+                    <li><asp:LinkButton ID="lbLogout" runat="server" OnClick="lbLogout_Click">安全退出</asp:LinkButton></li>
+                </ul>
+            </nav>
+        </header>
+
+        <%-- 主内容区域 --%>
+        <main class="main-content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <%-- 统一的页脚 --%>
+        <footer class="main-footer">
+            <p>&copy; <%= DateTime.Now.Year %> 停车管理系统. All Rights Reserved.</p>
+        </footer>
+    </form>
+</body>
+</html>

@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\styles\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\styles\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|e:\\\u6587\u6863\\098 c# asp.net \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\parkingmanagementsystem\\parkingmanagementsystem\\parkingmanagementsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\recordmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\recordmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\recordmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\recordmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\parkingstatus.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\parkingstatus.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\spacemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\spacemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\manualparking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\manualparking.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\usermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\usermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\parkingstatus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\parkingstatus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\spacemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\spacemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\userdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\userdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\myrecords.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\myrecords.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\userdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\userdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\manualparking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\manualparking.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\usermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\usermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\admin\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\admin\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user\\myrecords.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user\\myrecords.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\parkingmanagementsystem\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FC444436-490B-48B5-A22A-68896EC34864}|ParkingManagementSystem\\ParkingManagementSystem.csproj|solutionrelative:parkingmanagementsystem\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserManagement.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\UserManagement.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\UserManagement.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\UserManagement.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\UserManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:46:56.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManualParking.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\ManualParking.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\ManualParking.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\ManualParking.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\ManualParking.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:48:33.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.Master",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\Admin.Master",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\Admin.Master",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\Admin.Master",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\Admin.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:46:15.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\DBHelper.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\DBHelper.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\DBHelper.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\DBHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T07:20:26.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecordManagement.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\RecordManagement.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\RecordManagement.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\RecordManagement.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\RecordManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:47:44.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Web.config",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Web.config",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Web.config",
+              "RelativeToolTip": "ParkingManagementSystem\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-21T06:41:07.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.css",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Styles\\Main.css",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Styles\\Main.css",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Styles\\Main.css",
+              "RelativeToolTip": "ParkingManagementSystem\\Styles\\Main.css",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-21T06:41:55.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecordManagement.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\RecordManagement.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\RecordManagement.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\RecordManagement.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\RecordManagement.aspx.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAiwMEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:47:52.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParkingStatus.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\ParkingStatus.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\ParkingStatus.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\ParkingStatus.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\ParkingStatus.aspx.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwHQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T08:33:40.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpaceManagement.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\SpaceManagement.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\SpaceManagement.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\SpaceManagement.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\SpaceManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:47:24.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ParkingStatus.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\ParkingStatus.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\ParkingStatus.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\ParkingStatus.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\ParkingStatus.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T08:33:32.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Register.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Register.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Register.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:43:43.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Register.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Register.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Register.aspx.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAqwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:44:02.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserDashboard.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\UserDashboard.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\UserDashboard.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\UserDashboard.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\UserDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:44:30.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserDashboard.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\UserDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\UserDashboard.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\UserDashboard.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\UserDashboard.aspx.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAkwJ0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:44:38.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Login.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Login.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Login.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:43:18.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SpaceManagement.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\SpaceManagement.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\SpaceManagement.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\SpaceManagement.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\SpaceManagement.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:47:31.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\AdminDashboard.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAkwJcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:46:40.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Login.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Login.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Login.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:43:25.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\AdminDashboard.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\AdminDashboard.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:46:33.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyRecords.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\MyRecords.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\MyRecords.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\MyRecords.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\MyRecords.aspx.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAkwKsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:45:34.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManualParking.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\ManualParking.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\ManualParking.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\ManualParking.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\ManualParking.aspx.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAgwAMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:48:45.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Profile.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\Profile.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\Profile.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\Profile.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\Profile.aspx.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAkwOkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:45:51.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserManagement.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAkwMQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:47:09.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin.Master.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\Admin.Master.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Admin\\Admin.Master.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Admin\\Admin.Master.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Admin\\Admin.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:46:23.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Profile.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\Profile.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\Profile.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\Profile.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\Profile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:45:44.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MyRecords.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\MyRecords.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User\\MyRecords.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User\\MyRecords.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\User\\MyRecords.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:45:26.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Default.aspx.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Default.aspx.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:44:16.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Default.aspx",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\Default.aspx",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\Default.aspx",
+              "RelativeToolTip": "ParkingManagementSystem\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:44:10.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.Master.cs",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User.Master.cs",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User.Master.cs",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User.Master.cs",
+              "RelativeToolTip": "ParkingManagementSystem\\User.Master.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T06:43:07.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User.Master",
+              "DocumentMoniker": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User.Master",
+              "RelativeDocumentMoniker": "ParkingManagementSystem\\User.Master",
+              "ToolTip": "E:\\\u6587\u6863\\098 C# ASP.NET \u505C\u8F66\u7BA1\u7406\u7CFB\u7EDF\\ParkingManagementSystem\\ParkingManagementSystem\\ParkingManagementSystem\\User.Master",
+              "RelativeToolTip": "ParkingManagementSystem\\User.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-21T06:42:55.718Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

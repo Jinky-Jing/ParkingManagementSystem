@@ -1,0 +1,295 @@
+﻿/* --- 全局与基础样式 --- */
+body {
+    font-family: 'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    font-size: 16px;
+}
+
+/* --- 头部和导航 --- */
+.main-header, .admin-header {
+    background-color: #009c0c; /* #005A9C; 沉稳的蓝色 */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+    .main-header h1, .admin-header h1 {
+        margin: 0;
+        font-size: 1.8em;
+    }
+
+    .main-header nav ul, .admin-header nav ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .main-header nav li, .admin-header nav li {
+        display: inline-block;
+        margin-left: 20px;
+    }
+
+    .main-header nav a, .admin-header nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 1.1em;
+        padding: 5px 10px;
+        border-radius: 4px;
+        transition: background-color 0.3s;
+    }
+
+        .main-header nav a:hover, .admin-header nav a:hover {
+            background-color: #55b95d; /* #004a80; */
+        }
+
+/* --- 主体与页脚 --- */
+.main-content {
+    padding: 30px;
+    min-height: calc(100vh - 160px);
+}
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #aaa;
+}
+
+/* --- 表单容器 (登录、注册等) --- */
+.login-container, .form-container, .management-section {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.management-section {
+    width: auto;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+    .login-container h2, .form-container h2, .management-section h2 {
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 25px;
+        color: #005A9C;
+        border-bottom: 2px solid #f0f0f0;
+        padding-bottom: 10px;
+    }
+
+    .management-section h2 {
+        text-align: left;
+    }
+
+/* --- 表单元素 --- */
+.form-group, .form-row {
+    margin-bottom: 15px;
+}
+
+    .form-group label, .form-row label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .form-row label {
+        display: inline-block;
+        width: 100px;
+        font-weight: bold;
+    }
+
+/* 统一输入框、下拉框样式 */
+.asp-textbox, .asp-dropdown {
+    width: 250px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.login-container .asp-textbox {
+    width: 95%;
+}
+
+/* 统一按钮样式 */
+.asp-button {
+    padding: 10px 20px;
+    background-color: #009c0c; /* #007BFF; */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.05em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .asp-button:hover {
+        background-color: #0056b3;
+    }
+
+.login-container .asp-button {
+    width: 100%;
+    padding: 12px;
+}
+
+/* 验证器错误提示 */
+.validator-error {
+    color: #d9534f;
+    font-size: 0.9em;
+    margin-left: 5px;
+}
+
+/* --- GridView 美化 --- */
+.data-grid {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1em;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+    .data-grid th, .data-grid td {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        text-align: left;
+        vertical-align: middle;
+    }
+
+    .data-grid th {
+        background-color: #009c0c; /*  #005A9C; */
+        color: white;
+        font-weight: bold;
+    }
+
+    .data-grid tr:nth-of-type(even) {
+        background-color: #f3f3f3;
+    }
+
+    .data-grid tr:hover {
+        background-color: #e2eafc;
+    }
+
+    .data-grid a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+        .data-grid a:hover {
+            text-decoration: underline;
+        }
+
+.gridview-pager {
+    background-color: #f8f9fa;
+}
+
+    .gridview-pager td {
+        padding: 10px;
+    }
+
+    .gridview-pager a, .gridview-pager span {
+        padding: 5px 10px;
+        margin: 0 2px;
+        border-radius: 3px;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+    .gridview-pager span {
+        background-color: #007bff;
+        color: #fff;
+        border-color: #007bff;
+    }
+
+/* --- 管理首页卡片样式 --- */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-card {
+    flex-grow: 1;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    min-width: 200px;
+}
+
+    .stat-card .stat-title {
+        font-size: 1.1em;
+        color: #6c757d;
+    }
+
+    .stat-card .stat-number {
+        font-size: 2.5em;
+        font-weight: bold;
+        color: #005A9C;
+        margin: 10px 0;
+    }
+
+/* --- 车位可视化样式 --- */
+.parking-lot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.parking-space {
+    width: 80px;
+    height: 60px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #495057;
+    position: relative;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+    .parking-space:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .parking-space.available {
+        background-color: #d4edda;
+        color: #28a745;
+    }
+
+    .parking-space.occupied {
+        background-color: #f8d7da;
+        color: #dc3545;
+    }
+
+/* --- 状态标签 --- */
+.status-available, .status-parked {
+    color: #28a745;
+    font-weight: 500;
+}
+
+.status-occupied, .status-finished {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+.status-occupied {
+    color: #fd7e14;
+}

@@ -1,0 +1,47 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="User.master.cs" Inherits="ParkingManagementSystem.UserMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>停车场管理系统 - 用户中心</title>
+    <%-- 引用我们之前创建的CSS文件 --%>
+    <link href="~/Styles/Main.css" rel="stylesheet" />
+    <%-- 这是一个占位符，允许子页面添加自己特有的<head>内容，如额外的CSS或JS --%>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <%-- 统一的页头区域 --%>
+        <header class="main-header">
+            <h1>停车场用户中心</h1>
+            <nav>
+                <ul>
+                    <li><a href="/User/UserDashboard.aspx">用户首页</a></li>
+                    <li><a href="/User/ParkingStatus.aspx">实时车位</a></li>
+                    <li><a href="/User/MyRecords.aspx">我的记录</a></li>
+                    <li><a href="/User/Profile.aspx">个人资料</a></li>
+                    <li>
+                        <%-- “安全退出”按钮，点击后会执行后台代码 --%>
+                        <asp:LinkButton ID="lbLogout" runat="server" OnClick="lbLogout_Click" CausesValidation="false">安全退出</asp:LinkButton>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <%-- 主内容区域 --%>
+        <main class="main-content">
+            <%-- 这是一个占位符，所有子页面的具体内容将在这里呈现 --%>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <%-- 统一的页脚区域 --%>
+        <footer class="main-footer">
+            <p>&copy; <%= DateTime.Now.Year %> 停车管理系统. All Rights Reserved.</p>
+        </footer>
+    </form>
+</body>
+</html>
