@@ -49,24 +49,28 @@
         <h2>手动车辆出场</h2>
         <p>以下是当前所有在场车辆列表。点击“结算出场”以完成操作。</p>
         <asp:GridView ID="gvParkedVehicles" runat="server"
-            AutoGenerateColumns="False" CssClass="data-grid"
-            DataKeyNames="RecordID" OnRowCommand="gvParkedVehicles_RowCommand">
-            <Columns>
-                <asp:BoundField DataField="SpaceNumber" HeaderText="车位号" />
-                <asp:BoundField DataField="LicensePlate" HeaderText="车牌号" />
-                <asp:BoundField DataField="EntryTime" HeaderText="入场时间" DataFormatString="{0:yyyy-MM-dd HH:mm}" />
-                <asp:TemplateField HeaderText="操作">
-                    <ItemTemplate>
-                        <asp:LinkButton ID="btnExit" runat="server" 
-                            CommandName="ManualExit" 
-                            CommandArgument='<%# Eval("RecordID") %>'
-                            OnClientClick="return confirm('确认要为该车辆办理出场结算吗？');">结算出场</asp:LinkButton>
-                    </ItemTemplate>
-                </asp:TemplateField>
-            </Columns>
-            <EmptyDataTemplate>
-                当前没有车辆在场。
-            </EmptyDataTemplate>
-        </asp:GridView>
+    AutoGenerateColumns="False" CssClass="data-grid"
+    DataKeyNames="RecordID" OnRowCommand="gvParkedVehicles_RowCommand">
+    <Columns>
+        <asp:BoundField DataField="SpaceNumber" HeaderText="车位号" />
+        <asp:BoundField DataField="LicensePlate" HeaderText="车牌号" />
+        <asp:BoundField DataField="EntryTime" HeaderText="入场时间" DataFormatString="{0:yyyy-MM-dd HH:mm}" />
+        <asp:TemplateField HeaderText="操作">
+            <ItemTemplate>
+                <asp:LinkButton ID="btnExit" runat="server" 
+                    CommandName="ManualExit" 
+                    CommandArgument='<%# Eval("RecordID") %>'
+                    CausesValidation="false"
+                    OnClientClick="return confirm('确认要为该车辆办理出场结算吗？');">
+                    结算出场
+                </asp:LinkButton>
+            </ItemTemplate>
+        </asp:TemplateField>
+    </Columns>
+    <EmptyDataTemplate>
+        当前没有车辆在场。
+    </EmptyDataTemplate>
+</asp:GridView>
+
     </div>
 </asp:Content>
